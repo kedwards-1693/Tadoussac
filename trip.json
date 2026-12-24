@@ -1,0 +1,498 @@
+{
+  "updated": "2026-12-24",
+  "trip": {
+    "title": "Time Together",
+    "subtitle": "Tadoussac & the Saguenay Fjord",
+    "start": "2027-09-12",
+    "end": "2027-09-17",
+    "dates": "September 12 – 17, 2027",
+    "summary": "Six days, five nights: three nights by the whales in Tadoussac, two in a cabin under the fjord cliffs."
+  },
+  "bookings": [
+    {
+      "id": "hotel",
+      "title": "Hôtel Tadoussac",
+      "for": "Nights of Sun 12, Mon 13 & Tue 14",
+      "window": "Done",
+      "opens": "2026-11-01",
+      "status": "booked",
+      "links": [
+        [
+          "Hotel listing",
+          "https://quebecmaritime.ca/en/company/hotel-tadoussac"
+        ]
+      ],
+      "note": "Check-in from 4 pm, check-out by 11 am. Note the cancellation deadline in case the whale-tour plans shift."
+    },
+    {
+      "id": "chalet",
+      "title": "Baie-Éternité chalet (Sépaq Écho)",
+      "for": "Nights of Wed 15 & Thu 16",
+      "window": "Done",
+      "opens": "2026-10-01",
+      "status": "booked",
+      "links": [
+        [
+          "Sépaq chalets",
+          "https://www.sepaq.com/fr/reservation/chalet/parc-national-du-fjord-du-saguenay/chalet-echo/le-tableau"
+        ]
+      ],
+      "note": "Park entry for these days was added at checkout. Register at the visitor centre on arrival. New Sépaq cancellation rules apply to stays from April 30, 2027."
+    },
+    {
+      "id": "zodiac",
+      "title": "Zodiac whale tour",
+      "for": "Mon Sep 13, earliest departure",
+      "window": "March – May 2027",
+      "opens": "2027-03-01",
+      "status": "todo",
+      "links": [
+        [
+          "Croisières AML zodiacs",
+          "https://www.croisieresaml.com/en/our-cruises/zodiac-whale-watching-tours"
+        ]
+      ],
+      "note": "2 h or 2.5 h trips. Add AML-FLEX so you can move it once (Tuesday morning is the backup). Confirm the 2027 season runs past mid-September."
+    },
+    {
+      "id": "mathilde",
+      "title": "Dinner at Chez Mathilde",
+      "for": "Mon Sep 13",
+      "window": "Summer 2027, once bookings open",
+      "opens": "2027-06-01",
+      "status": "todo",
+      "links": [
+        [
+          "Tadoussac restaurants",
+          "https://tastet.ca/en/lists/restaurants-in-tadoussac-where-to-eat-well-our-recommendations"
+        ]
+      ],
+      "note": "Seasonal (June to end of October) and small. Reserve through the restaurant's booking link once it opens."
+    },
+    {
+      "id": "thursday",
+      "title": "Via ferrata or fjord cruise",
+      "for": "Thu Sep 16, afternoon",
+      "window": "May – June 2027",
+      "opens": "2027-05-01",
+      "status": "optional",
+      "links": [
+        [
+          "Via ferrata",
+          "https://www.sepaq.com/en/reservation/via-ferrata/parc-national-du-fjord-du-saguenay"
+        ],
+        [
+          "Fjord cruise",
+          "https://www.sepaq.com/en/reservation/cruise/parc-national-du-fjord-du-saguenay/croisiere-sans-escale"
+        ]
+      ],
+      "note": "Pick one, or rest after the Statue trail. Small groups and limited slots; cruise schedules shrink after Labour Day."
+    },
+    {
+      "id": "summum",
+      "title": "Lunch at Bistro Summum, La Baie",
+      "for": "Fri Sep 17",
+      "window": "A few weeks before",
+      "opens": "2027-08-15",
+      "status": "optional",
+      "links": [
+        [
+          "Bistro Summum",
+          "https://sortirauquebec.com/en/listing/restaurant/bistro-cafe-summum-la-baie"
+        ]
+      ],
+      "note": "Reservations recommended. Hours aren't posted online, so call ahead. A cooler picnic on Route 175 works too."
+    },
+    {
+      "id": "passes",
+      "title": "Park day passes",
+      "for": "Mon Sep 13 & Tue Sep 14",
+      "window": "Week before the trip",
+      "opens": "2027-09-05",
+      "status": "todo",
+      "links": [
+        [
+          "Sépaq daily access",
+          "https://www.sepaq.com/fr/reservation/achat/pcm-acces-quotidien"
+        ]
+      ],
+      "note": "About $10.30 per adult per day (2026 rate). Optional to buy ahead; you can also pay at the visitor centre."
+    },
+    {
+      "id": "hours",
+      "title": "Confirm restaurant & museum hours",
+      "for": "Whole trip",
+      "window": "Week before the trip",
+      "opens": "2027-09-05",
+      "status": "todo",
+      "links": [
+        [
+          "Musée du Fjord hours",
+          "https://www.museedufjord.com/en/horaires"
+        ]
+      ],
+      "note": "Many places here are seasonal and cut hours after Labour Day."
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "date": "Sunday, September 12",
+      "title": "The Road North",
+      "sleep": "Hôtel Tadoussac",
+      "park": "No park entry needed",
+      "colour": "out",
+      "rows": [
+        [
+          "Morning",
+          "Leave Stittsville by 7:30 with the cooler packed. About 4.5 hours to Québec City via the 417 and 40.",
+          []
+        ],
+        [
+          "Lunch",
+          "Montmorency Falls, just past Québec City: a cooler picnic or the Manoir Montmorency terrace. Keep it to about an hour, and skip Old Québec (parking and traffic would cost 1–1.5 hours).",
+          [
+            [
+              "Manoir terrace",
+              "https://sortirauquebec.com/en/listing/restaurant/manoirs-restaurant-and-terrace/"
+            ],
+            [
+              "The falls",
+              "https://www.quebec-cite.com/en/businesses/parc-de-la-chute-montmorency"
+            ]
+          ]
+        ],
+        [
+          "Afternoon",
+          "About 2.5 hours on Route 138 through Charlevoix, then the free 10-minute ferry from Baie-Sainte-Catherine. Aim to reach Tadoussac around 4:30–5.",
+          [
+            [
+              "Ferry",
+              "https://traversiers.com/en/our-ferries/tadoussac-baie-sainte-catherine-ferry/contact-information"
+            ]
+          ]
+        ],
+        [
+          "Evening",
+          "Check in, then the short Pointe-de-l'Islet loop at sunset. Dinner at La Bolée: casual, local meat and seafood.",
+          [
+            [
+              "Where to eat",
+              "https://tastet.ca/en/lists/restaurants-in-tadoussac-where-to-eat-well-our-recommendations"
+            ]
+          ]
+        ]
+      ],
+      "tip": "Sunday traffic heads the other way. Sunset is around 7:15 pm in mid-September."
+    },
+    {
+      "n": 2,
+      "date": "Monday, September 13",
+      "title": "Whale Day",
+      "sleep": "Hôtel Tadoussac",
+      "park": "Day pass",
+      "colour": "out",
+      "rows": [
+        [
+          "Morning",
+          "Zodiac whale tour (2–2.5 h) from the Tadoussac wharf. Dress warmer than you think.",
+          [
+            [
+              "Book AML",
+              "https://www.croisieresaml.com/en/our-cruises/zodiac-whale-watching-tours"
+            ]
+          ]
+        ],
+        [
+          "Lunch",
+          "Café Bohème in the village, or a picnic from the cooler.",
+          [
+            [
+              "Where to eat",
+              "https://tastet.ca/en/lists/restaurants-in-tadoussac-where-to-eat-well-our-recommendations"
+            ]
+          ]
+        ],
+        [
+          "Afternoon",
+          "The Tadoussac dunes, then your paddleboards in the sheltered bay off the town beach, only if the water is calm. Stay close to shore, wear life jackets, keep well away from whales.",
+          [
+            [
+              "Day pass",
+              "https://www.sepaq.com/fr/reservation/achat/pcm-acces-quotidien"
+            ],
+            [
+              "Marine park rules",
+              "https://parks.canada.ca/amnc-nmca/qc/saguenay/visit/comportements-guidelines"
+            ]
+          ]
+        ],
+        [
+          "Dinner",
+          "The special dinner: Chez Mathilde, seasonal cooking from local producers. Reserve ahead.",
+          [
+            [
+              "Chez Mathilde",
+              "https://tastet.ca/en/lists/restaurants-in-tadoussac-where-to-eat-well-our-recommendations"
+            ]
+          ]
+        ]
+      ],
+      "tip": "Book the earliest zodiac you can face. If fog or wind cancels it, Tuesday morning is the backup."
+    },
+    {
+      "n": 3,
+      "date": "Tuesday, September 14",
+      "title": "Whales from the Shore",
+      "sleep": "Hôtel Tadoussac",
+      "park": "Day pass",
+      "colour": "out",
+      "rows": [
+        [
+          "Morning",
+          "Cap-de-Bon-Désir, 20 minutes east: a former lighthouse station where whales often pass close to the rocks. Parks Canada site, small admission at the door.",
+          [
+            [
+              "Parks Canada",
+              "https://parks.canada.ca/amnc-nmca/qc/saguenay/visit/cap-de-bon-desir"
+            ]
+          ]
+        ],
+        [
+          "Lunch",
+          "Picnic from the cooler at Cap-de-Bon-Désir.",
+          []
+        ],
+        [
+          "Afternoon",
+          "Baie-Sainte-Marguerite, 30–40 minutes up Route 172, for the beluga lookout. Then a slow afternoon in the village.",
+          [
+            [
+              "Day pass",
+              "https://www.sepaq.com/fr/reservation/achat/pcm-acces-quotidien"
+            ],
+            [
+              "Park info",
+              "https://www.sepaq.com/pq/sag/decouvrir"
+            ]
+          ]
+        ],
+        [
+          "Evening",
+          "A drink with the view at Le Coquart, then something easy: Le Connaisseur or back to La Bolée.",
+          [
+            [
+              "Where to eat",
+              "https://tastet.ca/en/lists/restaurants-in-tadoussac-where-to-eat-well-our-recommendations"
+            ]
+          ]
+        ]
+      ],
+      "tip": "Restock the cooler tonight for two cabin dinners and a trail lunch."
+    },
+    {
+      "n": 4,
+      "date": "Wednesday, September 15",
+      "title": "Into the Fjord",
+      "sleep": "Our cabin, Baie-Éternité",
+      "park": "Included with cabin",
+      "colour": "fjord",
+      "rows": [
+        [
+          "Morning",
+          "Check out, ferry back across, then Route 170 to L'Anse-Saint-Jean (about 1.25 h). Walk the covered bridge and wharf.",
+          []
+        ],
+        [
+          "Lunch",
+          "Bistro La Chasse-Pinte: a microbrewery pub with a patio over the fjord, about $15–30.",
+          [
+            [
+              "La Chasse-Pinte",
+              "https://saguenaylacsaintjean.ca/en/member/what-to-do/bistro-la-chasse-pinte"
+            ]
+          ]
+        ],
+        [
+          "Afternoon",
+          "The Anse-de-Tabatière lookout, a 10-minute walk to one of the best fjord views. Then on to Baie-Éternité (about 25 min) and check in.",
+          [
+            [
+              "Park info",
+              "https://www.sepaq.com/pq/sag/decouvrir"
+            ]
+          ]
+        ],
+        [
+          "Dinner",
+          "Cook at the cabin. A quiet night in.",
+          []
+        ]
+      ],
+      "tip": "Sépaq notes road work in the Baie-Éternité sector; allow an extra 15–20 minutes."
+    },
+    {
+      "n": 5,
+      "date": "Thursday, September 16",
+      "title": "Cliffs & Water",
+      "sleep": "Our cabin, Baie-Éternité",
+      "park": "Included with cabin",
+      "colour": "fjord",
+      "rows": [
+        [
+          "Morning",
+          "The Statue trail to Notre-Dame-du-Saguenay: about 7.6 km return, 3–4 hours, roughly 280 m of climbing. Lunch at the top.",
+          [
+            [
+              "Trail info",
+              "https://www.sepaq.com/pq/sag/decouvrir"
+            ]
+          ]
+        ],
+        [
+          "Afternoon",
+          "Pick one: the via ferrata, a 1.5-hour fjord cruise from the park wharf, or simply rest.",
+          [
+            [
+              "Via ferrata",
+              "https://www.sepaq.com/en/reservation/via-ferrata/parc-national-du-fjord-du-saguenay"
+            ],
+            [
+              "Fjord cruise",
+              "https://www.sepaq.com/en/reservation/cruise/parc-national-du-fjord-du-saguenay/croisiere-sans-escale"
+            ]
+          ]
+        ],
+        [
+          "Dinner",
+          "Campfire cookout at the cabin, and stars.",
+          []
+        ]
+      ],
+      "tip": "The Statue hike plus the via ferrata in one day is a lot. One big thing, one small thing."
+    },
+    {
+      "n": 6,
+      "date": "Friday, September 17",
+      "title": "Fjord Stories & Home",
+      "sleep": "Home",
+      "park": "No park entry needed",
+      "colour": "home",
+      "rows": [
+        [
+          "Morning",
+          "Leave the cabin by about 8:15. The Musée du Fjord in La Baie when it opens: aquarium, touch tank and the Navis film. Allow 1.5–2 hours.",
+          [
+            [
+              "Hours",
+              "https://www.museedufjord.com/en/horaires"
+            ],
+            [
+              "Visitor info",
+              "https://www.museedufjord.com/en/infos"
+            ]
+          ]
+        ],
+        [
+          "Lunch",
+          "Bistro Summum in La Baie (fjord-view terrace, reservations recommended), or a cooler picnic on Route 175.",
+          [
+            [
+              "Bistro Summum",
+              "https://sortirauquebec.com/en/listing/restaurant/bistro-cafe-summum-la-baie"
+            ]
+          ]
+        ],
+        [
+          "Afternoon",
+          "About 7 hours home via Route 175 through the Laurentides. Home around 6:30–7 pm.",
+          []
+        ]
+      ],
+      "tip": "The longest day. If it feels like too much, add a night in Québec City and drive home Saturday."
+    }
+  ],
+  "pacing": [
+    [
+      "Sun 12",
+      "Drive to Tadoussac",
+      "Long"
+    ],
+    [
+      "Mon 13",
+      "Whale tour",
+      "Full but easy"
+    ],
+    [
+      "Tue 14",
+      "Whales from shore",
+      "Relaxed"
+    ],
+    [
+      "Wed 15",
+      "Into the fjord",
+      "Relaxed"
+    ],
+    [
+      "Thu 16",
+      "Statue trail",
+      "Active"
+    ],
+    [
+      "Fri 17",
+      "Museum and drive home",
+      "Long"
+    ]
+  ],
+  "packing": {
+    "On the water": [
+      "Stand-up paddleboards, paddles & pump",
+      "Life jackets (one each)",
+      "Leash, dry bag, phone pouch",
+      "Wetsuit or quick-dry warm layers"
+    ],
+    "Cooler & food": [
+      "Cooler and ice packs",
+      "Breakfasts, picnic lunches, snacks, water",
+      "Food for two cabin dinners",
+      "Reusable bottles and a thermos"
+    ],
+    "For the cabin": [
+      "Sheets & pillowcases (or sleeping bags)",
+      "Pillows",
+      "Bath towels and dish towels",
+      "Dish soap, matches or a lighter",
+      "Flashlight or headlamp"
+    ],
+    "Clothes & gear": [
+      "Bathing suits",
+      "Warm layers, rain shells, toque",
+      "Good hiking shoes",
+      "Binoculars and a camera",
+      "Toiletries and any medications",
+      "Park pass & booking confirmations"
+    ]
+  },
+  "park": [
+    [
+      "Cabin nights (Wed–Thu)",
+      "Included",
+      "Your chalet booking covers park entry for those days."
+    ],
+    [
+      "Other park days (Mon–Tue)",
+      "≈ $10.30 / adult / day",
+      "Buy ahead online or pay at the visitor centre. Roughly $40 for two adults."
+    ],
+    [
+      "Annual pass",
+      "Skip it",
+      "About $93 per adult. Only worth it if you'll visit other Québec parks that year."
+    ],
+    [
+      "Cap-de-Bon-Désir",
+      "Parks Canada",
+      "Not covered by Sépaq passes; small admission at the door."
+    ]
+  ]
+}
