@@ -9,7 +9,8 @@ It shows what's booked, what to book next, the day-by-day plan, park passes and 
 |---|---|
 | `index.html` | The app (landing page + planner). |
 | `trip.json` | **The shared data.** Booking statuses, notes, days, packing list. Edit this to update the app for both of us. |
-| `manifest.webmanifest`, `assets/` | Icons and the hero picture, so it can be added to a phone's home screen. |
+| `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` | The home-screen icon. |
+| `assets/` | Optional spare copy of the picture (it's also built into `index.html`). |
 
 ## Put it online with GitHub Pages
 
@@ -18,17 +19,22 @@ It shows what's booked, what to book next, the day-by-day plan, park passes and 
 3. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and **Save**.
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/time-together/`. Send that link to Tim.
 
-## Mark something as booked
+## Mark something as booked (from your phone)
 
-1. Open the app and tap **Edit trip.json on GitHub** (at the bottom of the Bookings section), or open `trip.json` in the repository and click the pencil icon.
-2. Find the item (for example `"id": "zodiac"`) and change `"status": "todo"` to `"status": "booked"`.
-   Statuses: `booked`, `todo`, `optional`, `skipped`.
-3. Optionally update `"note"` and the `"updated"` date at the top.
-4. Click **Commit changes**. Refresh the app after a minute or two. Tim sees the same thing.
+**One-time setup on each phone**
+1. In the app, scroll to the bottom of **Bookings**. Tap **GitHub's new key page** and sign in.
+2. Name the key (for example "Trip planner, Kirsty's phone"), and set an expiry date after the trip.
+3. Under **Repository access**, choose **Only select repositories** and pick this repository.
+4. Under **Permissions → Repository permissions**, set **Contents** to **Read and write**. Leave everything else alone.
+5. Tap **Generate token**, copy it, go back to the app, paste it into **GitHub key**, check the username and repository name, and tap **Connect**.
 
-Keep the quotation marks and commas exactly as they are. If the page stops showing changes after an edit, a comma or quote is probably missing. GitHub's editor highlights the problem line.
+**After that:** tap **Update** on any booking, choose Booked / To book / Optional / Skipped, edit the note if you like, and tap **Save**. Tim sees it the next time he opens the app (allow a minute or two).
 
-To let Tim edit too, add him under **Settings → Collaborators**.
+**For Tim's phone:** GitHub keys only work on repositories the key's owner owns, so make a second key from *your* account (name it "Trip planner, Tim's phone") and paste it into the app on his phone.
+
+**Keeping it safe:** the key can only change this one repository. Don't put confirmation numbers or payment details in notes. To remove it from a phone, tap **Disconnect this phone**. To cancel a key completely, go to GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens and delete it.
+
+**Editing by hand still works:** open `trip.json` on GitHub, click the pencil, change `"status"` to `booked`, `todo`, `optional` or `skipped`, and commit. Keep the quotation marks and commas exactly as they are.
 
 ## Add it to a phone
 
